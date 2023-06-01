@@ -1,5 +1,4 @@
-# Online Informative Annexes for OOXML
-## Online informative "annexes" for ISO/IEC 29500 (OOXML)
+# Online informative "annexes" for ISO/IEC 29500 (OOXML)
 WG4 Convenor (MURATA Makoto)
 
 ## 1. Inroduction
